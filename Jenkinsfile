@@ -11,7 +11,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/gowdasanjanab5/lab55.git'
+                    url: 'https://github.com/gowdasanjanab5/test-2.git'
             }
         }
 
