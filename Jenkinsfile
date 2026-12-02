@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = 'sanjana57/lab55'
+        DOCKER_IMAGE = 'sanjana57/test-2'
         DOCKER_CREDENTIALS = 'dockerhub-credentials'
         DOCKER_EXE = 'C:\\Users\\geeth\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe'
     }
